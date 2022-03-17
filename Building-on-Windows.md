@@ -8,7 +8,7 @@ Visual Studio Installer: C++ Tools
 
 You'll need `git` installed in your computer to pull the code. You can get it [here](https://git-scm.com/download/win). Then open Command Prompt and change directory (`cd`) to a path where you would like to store the code like `C:\Windows`. Don't forget to include the **--recursive** parameter. Otherwise additional dependencies won't be downloaded and the code will not compile.
 
-![](https://camo.githubusercontent.com/d6f4463a428e709b944d1ebd0264e15c55317f39dc4fe392f4d7bfc1b17b5bf8/68747470733a2f2f692e696d6775722e636f6d2f62326a306742542e706e67)  
+![](https://user-images.githubusercontent.com/78354625/158768369-33ce4ac8-c99f-4236-98e1-e19f54db6a88.png)
 
 You should also use `setx` to define the directory where GTA is installed in your computer. Usually it's in `C:\Program Files (x86)\Steam\steamapps\common\Grand Theft Auto 3`. This is necessary to copy the `re3` executable into GTA 3 directory after each build.
 
